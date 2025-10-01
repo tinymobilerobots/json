@@ -1,0 +1,19 @@
+name: json
+id: ari:cloud:compass:cfcac060-7aaa-4fd9-bc94-8a8d7791ae2d:component/ae0ca6a8-6f63-451e-a3a5-f11897c0130a/9aeb3cec-399b-429a-af20-d89c9caecd61
+description: JSON for Modern C++
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/tinymobilerobots/json
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields:
+  - name: Bounded Context
+    type: single_select
+    value: null
